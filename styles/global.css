@@ -1,0 +1,52 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --brand-light: #59b2ff;
+  --brand-mid: #3487cf;
+  --brand-dark: #1d6fb6;
+
+  --purple-color: #b259ff;
+  --fuschia-color: #ff59f9;
+  --pink-color: #ff598b;
+  --orange-color: #ff8b59;
+  --yellow-color: #FFcd59;
+  --lime-color: #e1ff59;
+  --green-color: #59ff91;
+  --cyan-color: #59fff9;
+  --navy-color: #6a59ff;
+
+  --danger: #ff5959;
+
+  --input-base: #1c1f21;
+  --input-stroke: #363b40;
+  --input-placeholder: #869198;
+
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2d3136;
+  --shape-hover: #383d42;
+
+  --text-body: #c8cdd0;
+  --text-heading: #f9f9f9;
+
+  --font-family-logo: "Leckerli One", cursive;
+  --font-family-head: "Baloo 2", sans-serif;
+  --font-family-body: "Open Sans", sans-serif;
+
+  --font-logo: 400 2.5rem/normal var(--font-family-logo);
+  --font-heading-md: 800 1.75rem/normal var(--font-family-head);
+  --font-heading-sm: 800 1.12rem/normal var(--font-family-head);
+  --font-body-md: 500 1rem/normal var(--font-family-body);
+  --font-body-sm: 500 .8rem/normal var(--font-family-body);
+  --font-body-xs: 500 .75rem/normal var(--font-family-body)
+
+}
+
+body {
+  background-color: var(--shape-body);
+
+}
