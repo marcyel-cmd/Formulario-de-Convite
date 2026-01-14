@@ -27,9 +27,22 @@ fieldset {
       align-items: center;
     } 
 
+    .row-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
 
-  
-}
+    .radio-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+     
+    }
+ 
+      
+    }
+
+
 
 legend {
       font: var(--font-heading-sm);
