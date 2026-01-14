@@ -1,6 +1,6 @@
 #app  {
   display: grid;
-  grid-template-columns: 51.25% 48.75%;
+  grid-template-columns: 46.75% 54.25% ;
 
   height: 100vh;
   overflow: hidden;
@@ -8,11 +8,14 @@
 
 aside {
 
+  overflow: hidden;
   padding: 4rem;
   background-image: url(../assets/images/Background.png);
   background-repeat: no-repeat;
-  width: 100vh;
   height: 100vh ;
+
+
+
 
   & img {
     margin-bottom: 1rem ;
@@ -30,5 +33,15 @@ aside {
 }
 
 main {
-  overflow: hidden;
+
+  margin: 5rem 8.12rem ;
+  justify-items: left;
+
+
+  & h1 {
+    font: var(--font-heading-md) ;
+    color: var(--text-heading);
+    margin-bottom: 2.5rem;
+  }
+
 }

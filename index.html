@@ -14,7 +14,8 @@
   <link rel="stylesheet" href="../styles/index.css">
 
 </head>
-<body id="app">
+<body>
+  <div id="app">
   <aside>
     <div class="aside-container">
         <div class="logo">
@@ -26,10 +27,55 @@
   </aside>
 
   <main>
-    <div class="container">
-      <h1>testeeeee</h1>
+    <div class="main-container">
+      <h1>Crie seu convite</h1>
     </div>
+  <form action="">
+    <fieldset>
+       <div class="calendar-logo"> 
+          <img src="/assets/icons/calendar.svg" alt="ícone de calendário">
+          <legend>Sobre o evento</legend>
+        </div>
+
+      <fieldset>
+        <div class="input-wrapper">
+          <label for="title-event">Título</label>
+          <input type="text" name="title-event" id="title-event">
+        </div>
+
+        <div class="start-date-wrapper">
+          <label for="start-date">Início</label>
+            <input type="date" name="start-date" id="start-date">
+        </div>
+
+        <div class="end-date-wrapper">
+          <label for="end-date">Fim</label>
+            <input type="date" name="end-date" id="end-date">
+        </div>
+
+        <div class="type-location-wrapper">
+          <label for="type-location">Tipo</label>
+            <input type="radio" name="type" value="Presencial">
+            <input type="radio" name="type" value="Online">
+        </div>
+
+        <div class="local">
+          <label for="local">Local</label>
+            <input type="text" name="local" id="local">
+        </div>
+
+        <div class="description">
+          <label for="description">Descrição</label>
+          <textarea name="description" id="description" cols="30" rows="10"></textarea>
+            
+        </div>
+        
+      </fieldset>
+
+    </form>
+    </fieldset>
 
   </main>
+  <div id="app">
 </body>
 </html>

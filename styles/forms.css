@@ -1,0 +1,40 @@
+@import url(/styles/fiels/index.css);
+
+form {
+  margin-top: .5rem;
+  flex-direction: column;
+
+
+}
+
+fieldset {
+  border: none;
+  gap: 1rem;
+  display: grid;
+  
+
+    
+ 
+    & label {
+      font: var(--font-body-sm);
+      color: var(--input-placeholder);
+      
+      
+    }
+
+    .calendar-logo {
+      display: flex;
+      align-items: center;
+    } 
+
+
+  
+}
+
+legend {
+      font: var(--font-heading-sm);
+      color: var(--text-heading);
+      align-items: center;
+      margin-left: 12px;
+
+}
