@@ -40,7 +40,7 @@
       <fieldset>
         <div class="input-wrapper">
           <label for="title-event">Título</label>
-          <input type="text" name="title-event" id="title-event">
+          <input type="text" name="title-event" id="title-event" placeholder="Nome do evento">
         </div>
         
       <div class="row-group">
@@ -59,32 +59,33 @@
       <div class="row-group">
         <div>
           <div class="radio-group">
-            <label class="section-title">Tipo</label>
-  
-              <div class="radio-wrapper">
-                <div class="item">
-                  <input type="radio" name="type" id="presencial" value="Presencial">
-                  <label for="presencial">Presencial</label>
-                </div>
+              <label class="section-title">Tipo</label>
 
-                <div class="item">
-                  <input type="radio" name="type" id="online" value="Online">
-                  <label for="online">Online</label>
-                </div>
-              </div>
+            <div class="radio-wrapper">
+              <input type="radio" name="type" id="presencial" value="Presencial" checked>
+              <label for="presencial">
+                <i class="ph ph-buildings"><img src="/assets/icons/building-2.svg" alt=""></i> Presencial
+              </label>
+
+              <input type="radio" name="type" id="online" value="Online">
+              <label for="online">
+                <i class="ph ph-video-camera"><img src="/assets/icons/video.svg" alt=""></i> Online
+              </label>
+            </div>
           </div>
             
         </div>  
         <div class="local">
           <label for="local">Local</label>
-            <input type="text" name="local" id="local">
+            <input type="text" name="local" id="local" placeholder="Link ou endereço">
         </div>
       </div>
 
+     
+
         <div class="description">
           <label for="description">Descrição</label>
-          <textarea name="description" id="description" cols="30" rows="10"></textarea>
-            
+          <textarea name="description" id="description" cols="20" rows="10" placeholder="Escreva sobre os detalhes do evento"></textarea>
         </div>
         
       </fieldset>

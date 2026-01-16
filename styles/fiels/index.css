@@ -6,5 +6,11 @@ input[type="text"], input[type="date"], textarea, select{
   background-color: var(--input-base);
   border: 1px solid var(--input-stroke);
   margin: .5rem 0;
+  padding: 1rem 1.25rem;
+  color: var(--input-stroke);
 }
 
+input::placeholder {
+  color: var(--input-stroke);
+  align-items: center;
+}
