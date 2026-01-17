@@ -45,3 +45,11 @@ main {
   }
 
 }
+
+.Title-Logo {
+  display: flex;
+  font: var(--font-heading-sm);
+  color: var(--text-heading);
+  align-items: center;
+  gap: .75rem;
+}

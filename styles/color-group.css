@@ -1,0 +1,77 @@
+.color-group {
+  
+  
+  & label {
+    color: #ffff;
+    font: var(--font-body-sm);
+  }
+
+  .list-color-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  align-items: center;
+  margin: 1rem 0 1.75rem 0;
+}
+
+
+.color-option {
+  cursor: pointer;
+  position: relative;
+  display: inline-flex;
+}
+
+
+.color-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+.color-option span {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+
+  display: flex;                 
+  align-items: center;           
+  justify-content: center;       
+  background: var(--shape-button);
+  transition: box-shadow .2s ease, transform .15s ease;
+}
+
+
+.color-option span::before {
+  content: "";
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: currentColor;
+  display: block;
+}
+
+
+.color-option:hover span {
+  transform: scale(1.05);
+}
+
+
+.color-option input:checked + span {
+  box-shadow: 0 0 0 3px var(--brand-light)
+}
+
+
+.color-option.blue   { color:var(--brand-light); }
+.color-option.navy   { color:var(--navy-color); }
+.color-option.purple { color:var(--purple-color); }
+.color-option.fuschia{ color:var(--fuschia-color); }
+.color-option.pink   { color: var(--pink-color); }
+.color-option.danger { color:var(--danger); }
+.color-option.orange { color: var(--orange-color); }
+.color-option.yellow { color: var(--yellow-color); }
+.color-option.lime   { color:var(--lime-color); }
+.color-option.green  { color:var(--green-color); }
+.color-option.cyan   { color: var(--cyan-color); }
+
+}
