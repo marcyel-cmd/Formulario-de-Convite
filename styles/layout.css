@@ -1,6 +1,7 @@
 #app  {
   display: grid;
-  grid-template-columns: 46.75% 54.25% ;
+  grid-template-columns: 40.00% 60.00% ;
+  background-color: var(--shape-background);
 
   height: 100vh;
   overflow: hidden;
@@ -8,14 +9,14 @@
 
 aside {
 
-  overflow: hidden;
   padding: 4rem;
   background-image: url(../assets/images/Background.png);
   background-repeat: no-repeat;
-  height: 100vh ;
-
-
-
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
 
   & img {
     margin-bottom: 1rem ;
@@ -33,9 +34,11 @@ aside {
 }
 
 main {
-
-  margin: 5rem 8.12rem ;
+  overflow: auto;
+  padding: 5rem 8.12rem ;
   justify-items: left;
+  overflow-y: auto;
+  background-color: var(--shape-body);
 
 
   & h1 {
