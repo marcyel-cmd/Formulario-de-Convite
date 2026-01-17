@@ -1,0 +1,42 @@
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .5rem;
+}
+
+.card-grid input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.card-grid {
+  position: relative;
+  margin-top: 1rem;
+  background: var(--shape-button);
+  border: 2px solid var(--input-stroke);
+  border-radius: .4rem;
+  padding: .3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+  cursor: pointer;
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+
+  & span {
+    font: var(--font-body-sm);
+    color: var(--text-heading);
+    margin: .3rem;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    background: var(--shape-hover);
+  }
+
+  &:has(input:checked) {
+    border-color: var(--brand-light);
+    background: var(--shape-hover);
+  }
+}

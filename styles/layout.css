@@ -53,3 +53,9 @@ main {
   align-items: center;
   gap: .75rem;
 }
+
+.subtitle {
+    color: #ffff;
+    font: var(--font-body-sm);
+    margin-bottom: 1rem;
+  }
