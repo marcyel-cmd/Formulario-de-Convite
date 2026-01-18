@@ -7,6 +7,15 @@
   overflow: hidden;
 }
 
+html, body{
+  height: 100%;
+}
+
+body{
+  margin: 0;
+  overflow: hidden; /* 🔥 mata o scroll da página */
+}
+
 aside {
 
   padding: 4rem;

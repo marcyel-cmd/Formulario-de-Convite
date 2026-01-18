@@ -15,12 +15,16 @@
   align-items: start;
   cursor: pointer;
   user-select: none;
+
+  position: relative; /* 🔥 ESSENCIAL */
 }
 
 .check input{
   position: absolute;
+  inset: 0;          /* 🔥 ocupa a área do label */
   opacity: 0;
-  pointer-events: none;
+  margin: 0;
+  cursor: pointer;
 }
 
 .check .box{
