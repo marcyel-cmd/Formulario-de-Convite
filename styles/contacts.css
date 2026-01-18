@@ -1,0 +1,13 @@
+.contacts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 48px;
+  
+
+    & label {
+      font: var(--font-body-sm);
+      color: var(--input-placeholder);
+      display: flex;
+    }
+}

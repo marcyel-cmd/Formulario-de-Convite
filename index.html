@@ -251,34 +251,99 @@
                   </label>
                 </div>
 
-                <div class="upload-field">
-                    <div class="upload-labels">
-                      <span class="style-label">Foto de capa</span>
-                    </div>
+                <div class="upload" data-state="default" id="uploadCover">
+                <span class="upload-label">Foto de Capa</span>
 
                     <div class="upload-control">
-                      <input id="coverPhoto" class="upload-input" type="file" accept="image/*">
-
-                      <label for="coverPhoto" class="upload-btn">
+                      <input
+                        type="file"
+                        id="fileCover"
+                        class="upload-input"
+                        accept="image/*"
+                      >
+                    
+                      <label for="fileCover" class="upload-btn">
+                        <img class="upload-icon" src="/assets/icons/upload.svg" alt="">
                         <i class="ph ph-upload-simple"></i>
                         Selecionar
                       </label>
 
-                      <span class="upload-filename" id="coverPhotoName">Nenhum arquivo selecionado</span>
+                      <span class="upload-filename">
+                        Nenhum arquivo selecionado
+                      </span>
                     </div>
+
+                    <span class="upload-helper">
+                      Error message
+                    </span>
                   </div>
-
                 </div>
-            </div>
-
-
-
-
-          
+            </div>    
       </fieldset>
 
-    </form>
-    </fieldset>
+
+  <fieldset>
+          <div class="Title-Logo">
+              <img src="/assets/icons/contact.svg" alt="ícone de pincel">
+                <legend>Dados para contato</legend>
+          </div>
+
+          <div class="contact-name">
+            <label for="contact-name">Nome</label>
+            <input type="text" name="contact-name" id="contact-name" placeholder="Nome completo">
+          </div>
+
+          <div class="contacts">
+            <div class="contact-email">
+              <label for="contact-email">E-mail</label>
+              <input type="email" name="contact-email" id="contact-email" placeholder="exemplo@email.com">
+            </div>
+
+            <div class="contact-phone">
+              <label for="contact-phone">Telefone</label>
+              <input type="tel" name="contact-phone" id="contact-phone" placeholder="(99) 99999-9999">
+            </div>
+          </div>
+  </fieldset>
+</form>
+
+ <footer>
+    <div class="consent">
+  <label class="check">
+    <input type="checkbox" name="terms" required>
+    <span class="box" aria-hidden="true"></span>
+    <span class="text">
+      Li e concordo com os
+      <a href="#" class="link">Termos e Condições</a>
+      e com a
+      <a href="#" class="link">Política de Privacidade</a>
+    </span>
+  </label>
+
+  <label class="check">
+    <input type="checkbox" name="emailOffers">
+    <span class="box" aria-hidden="true"></span>
+    <span class="text">Aceito receber atualizações e promoções por e-mail</span>
+  </label>
+
+  <label class="check">
+    <input type="checkbox" name="smsOffers">
+    <span class="box" aria-hidden="true"></span>
+    <span class="text">Aceito receber atualizações e promoções por SMS</span>
+  </label>
+
+  <div class="consent-actions">
+    <button type="submit" class="btn-primary">
+      <i class="ph ph-magic-wand"></i>
+      Gerar convite
+    </button>
+  </div>
+</div>
+  </footer>
+
+</fieldset>
+
+ 
 
   </main>
 </div>

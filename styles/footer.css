@@ -1,0 +1,104 @@
+.consent{
+  margin-top: 1.25rem;
+  padding: 1rem;
+  margin-top: 1px solid var(--input-stroke);
+  border-radius: .8rem;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.check{
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: .75rem;
+  align-items: start;
+  cursor: pointer;
+  user-select: none;
+}
+
+.check input{
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.check .box{
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.25);
+  margin-top: 2px;
+  position: relative;
+  transition: background .15s ease, box-shadow .15s ease;
+}
+
+/* check “desenhado” */
+.check .box::after{
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border-right: 2px solid #0b1220;
+  border-bottom: 2px solid #0b1220;
+  transform: rotate(45deg);
+  opacity: 0;
+}
+
+/* texto */
+.check .text{
+  color: rgba(255,255,255,.7);
+  font: var(--font-body-sm);
+  line-height: 1.35;
+}
+
+/* links */
+.check .link{
+  color: var(--brand-light);
+  text-decoration: none;
+}
+.check .link:hover{
+  text-decoration: underline;
+}
+
+/* estado marcado */
+.check input:checked + .box{
+  background: var(--brand-light);
+  box-shadow: 0 0 0 3px rgba(97,176,255,.20);
+}
+.check input:checked + .box::after{
+  opacity: 1;
+}
+
+/* foco teclado (acessibilidade) */
+.check input:focus-visible + .box{
+  outline: 2px solid rgba(255,255,255,.6);
+  outline-offset: 3px;
+}
+
+/* ações (botão à direita) */
+.consent-actions{
+  display: flex;
+  justify-content: flex-end;
+  margin-top: .5rem;
+}
+
+/* botão (exemplo) */
+.btn-primary{
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .8rem 1.1rem;
+  border-radius: .7rem;
+  border: 0;
+  background: var(--brand-dark);
+  color: var(--text-heading);
+  font: var(--font-body-sm);
+  cursor: pointer;
+}
+.btn-primary:hover{
+  filter: brightness(1.05);
+}

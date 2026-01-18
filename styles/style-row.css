@@ -4,6 +4,7 @@
   gap: 10rem;
   margin-top: 28px;
   align-items: center;
+  margin-bottom: 48px;
 }
 
 
@@ -57,6 +58,10 @@
 .toggle-text{
   font: var(--font-body-md);
   color: var(--text-heading);
+  position: relative;
+  display: inline-block;
+  width: 7ch;
+  height: 1.2em;
 }
 
 
@@ -143,4 +148,72 @@
   overflow: hidden;
   text-overflow: ellipsis;
   max-width: 260px; /* ajuste conforme seu layout */
+}
+
+
+.upload{
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.upload-label{
+  font: var(--font-body-sm);
+  color: var(--input-placeholder);
+}
+
+.upload-control{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* input invisível */
+.upload-input{
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.upload-btn{
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+
+  padding: .6rem 1rem;
+  border-radius: .55rem;
+
+  background: var(--shape-button);
+  color: var(--text-heading);
+  font: var(--font-body-sm);
+
+  cursor: pointer;
+  transition: background .15s ease, box-shadow .15s ease;
+}
+
+.upload-btn:hover{
+  background: var(--shape-hover);
+}
+
+.upload-filename{
+  font: var(--font-body-sm);
+  color: rgba(255,255,255,.55);
+  max-width: 260px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* helper (erro) */
+.upload-helper{
+  font: var(--font-body-xs);
+  color: #ef4444;
+  display: none;
+}
+
+.upload-icon{
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  align-items: center;
 }
