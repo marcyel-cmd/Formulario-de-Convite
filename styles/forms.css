@@ -1,4 +1,6 @@
-@import url(/styles/fiels/index.css);
+@import url(./fiels/index.css);
+
+
 
 form {
   margin-top: .5rem;
